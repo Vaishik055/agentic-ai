@@ -1,11 +1,259 @@
-INFO:     Started server process [34155]
+INFO:     Started server process [37494]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-INFO:     127.0.0.1:50901 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:50905 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:50906 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58015 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58016 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58017 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58018 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58019 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58021 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58023 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58024 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58025 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58026 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58027 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58028 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58029 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58030 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58033 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58034 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58091 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58092 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58093 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58094 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58099 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58111 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58118 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58119 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58120 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58121 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58122 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58123 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58124 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58125 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58126 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58127 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58128 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58162 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58163 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58164 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58167 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58168 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58171 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58172 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58173 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58175 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58176 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58177 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58178 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58179 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58180 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58181 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58182 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58183 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58185 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58186 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58189 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58190 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58191 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58193 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58194 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58196 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58197 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58198 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58199 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58203 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58204 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58205 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58207 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58208 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58212 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58213 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58214 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58215 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58216 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58217 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58218 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58219 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58220 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58221 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58222 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58223 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58224 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58226 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58227 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58228 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58229 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58230 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58231 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58232 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58234 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58235 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58236 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58238 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58239 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58241 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58243 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58244 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58245 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58246 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58247 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58248 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58249 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58250 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58253 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58257 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58258 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58259 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58260 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58261 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58262 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58263 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58264 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58265 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58266 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58267 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58274 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58275 - "POST /agent/orchestrate HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58276 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58277 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58280 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58281 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58299 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58300 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58301 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58305 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58307 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58309 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58311 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58312 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58315 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58316 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58318 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58319 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58321 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58322 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58323 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58325 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58326 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58329 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58330 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58331 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58334 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58335 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58336 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58337 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58338 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58339 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58340 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58341 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58342 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58343 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58345 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58357 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58358 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58359 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58362 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58363 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58364 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58366 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58367 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58368 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58369 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58370 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58371 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58373 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58374 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58384 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58385 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58386 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58389 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58390 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58391 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58393 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58396 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58397 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58398 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58399 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58400 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58401 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58402 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58403 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58404 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58405 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58406 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58407 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58429 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58430 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58434 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58435 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58443 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58444 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58445 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58446 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58449 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58450 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58452 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58453 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58454 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58455 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58456 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58457 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58458 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58459 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58460 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58461 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58462 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58463 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58464 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58465 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58466 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58469 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58470 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58471 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58472 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58473 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58474 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58475 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58476 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58477 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58478 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58480 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58481 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58479 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58485 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58486 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58482 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58488 - "POST /predict/fertilizer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "POST /agent/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58505 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58506 - "POST /agent/crop HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58507 - "POST /predict/crop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58510 - "POST /agent/fertilizer HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58511 - "POST /predict/fertilizer HTTP/1.1" 200 OK
 INFO:     Shutting down
 INFO:     Waiting for application shutdown.
 INFO:     Application shutdown complete.
-INFO:     Finished server process [34155]
+INFO:     Finished server process [37494]
